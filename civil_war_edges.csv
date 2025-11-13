@@ -1,0 +1,67 @@
+Character1,Character2,Team1,Team2,ConnectionStrength,ConnectionType
+Captain America,Iron Man,Team Cap,Team Iron Man,5,former_close_allies
+Captain America,Winter Soldier,Team Cap,Team Cap,5,childhood_best_friends
+Captain America,Falcon,Team Cap,Team Cap,5,close_allies
+Captain America,Hawkeye,Team Cap,Team Cap,4,allies
+Captain America,Scarlet Witch,Team Cap,Team Cap,4,team_leader_member
+Captain America,Ant-Man,Team Cap,Team Cap,3,newly_recruited
+Captain America,Black Widow,Team Cap,Team Iron Man,4,former_close_allies
+Captain America,War Machine,Team Cap,Team Iron Man,3,acquaintances
+Captain America,Vision,Team Cap,Team Iron Man,3,allies_turned_opponents
+Captain America,Black Panther,Team Cap,Team Iron Man,2,adversaries
+Captain America,Spider-Man,Team Cap,Team Iron Man,2,brief_encounter
+Iron Man,War Machine,Team Iron Man,Team Iron Man,5,best_friends
+Iron Man,Black Widow,Team Iron Man,Team Iron Man,4,teammates
+Iron Man,Vision,Team Iron Man,Team Iron Man,4,creator_creation
+Iron Man,Spider-Man,Team Iron Man,Team Iron Man,3,mentor_protege
+Iron Man,Black Panther,Team Iron Man,Team Iron Man,3,allies
+Iron Man,Falcon,Team Iron Man,Team Cap,3,former_teammates
+Iron Man,Winter Soldier,Team Iron Man,Team Cap,1,antagonistic
+Iron Man,Hawkeye,Team Iron Man,Team Cap,3,former_teammates
+Iron Man,Scarlet Witch,Team Iron Man,Team Cap,2,conflicted_history
+Iron Man,Ant-Man,Team Iron Man,Team Cap,1,strangers
+Winter Soldier,Falcon,Team Cap,Team Cap,4,teammates_allies
+Winter Soldier,Hawkeye,Team Cap,Team Cap,2,limited_interaction
+Winter Soldier,Scarlet Witch,Team Cap,Team Cap,2,limited_interaction
+Winter Soldier,Ant-Man,Team Cap,Team Cap,2,limited_interaction
+Winter Soldier,Black Widow,Team Cap,Team Iron Man,3,complicated_past
+Winter Soldier,Black Panther,Team Cap,Team Iron Man,1,target_of_vengeance
+Winter Soldier,War Machine,Team Cap,Team Iron Man,2,opponents
+Winter Soldier,Vision,Team Cap,Team Iron Man,2,opponents
+Winter Soldier,Spider-Man,Team Cap,Team Iron Man,2,brief_combat
+Falcon,Hawkeye,Team Cap,Team Cap,3,teammates
+Falcon,Scarlet Witch,Team Cap,Team Cap,3,teammates
+Falcon,Ant-Man,Team Cap,Team Cap,3,teammates
+Falcon,Black Widow,Team Cap,Team Iron Man,3,former_teammates
+Falcon,War Machine,Team Cap,Team Iron Man,3,former_teammates
+Falcon,Vision,Team Cap,Team Iron Man,3,former_teammates
+Falcon,Spider-Man,Team Cap,Team Iron Man,2,combat_encounter
+Falcon,Black Panther,Team Cap,Team Iron Man,2,opponents
+Hawkeye,Scarlet Witch,Team Cap,Team Cap,4,mentor_protege
+Hawkeye,Ant-Man,Team Cap,Team Cap,3,teammates
+Hawkeye,Black Widow,Team Cap,Team Iron Man,5,close_friends
+Hawkeye,Vision,Team Cap,Team Iron Man,3,former_teammates
+Hawkeye,War Machine,Team Cap,Team Iron Man,2,former_teammates
+Hawkeye,Black Panther,Team Cap,Team Iron Man,1,minimal_interaction
+Hawkeye,Spider-Man,Team Cap,Team Iron Man,1,minimal_interaction
+Scarlet Witch,Ant-Man,Team Cap,Team Cap,2,teammates
+Scarlet Witch,Vision,Team Cap,Team Iron Man,5,romantic_connection
+Scarlet Witch,Black Widow,Team Cap,Team Iron Man,2,limited_interaction
+Scarlet Witch,War Machine,Team Cap,Team Iron Man,2,opponents
+Scarlet Witch,Black Panther,Team Cap,Team Iron Man,1,minimal_interaction
+Scarlet Witch,Spider-Man,Team Cap,Team Iron Man,1,minimal_interaction
+Ant-Man,Black Widow,Team Cap,Team Iron Man,1,minimal_interaction
+Ant-Man,War Machine,Team Cap,Team Iron Man,2,opponents
+Ant-Man,Vision,Team Cap,Team Iron Man,2,opponents
+Ant-Man,Black Panther,Team Cap,Team Iron Man,2,combat_encounter
+Ant-Man,Spider-Man,Team Cap,Team Iron Man,2,combat_encounter
+War Machine,Black Widow,Team Iron Man,Team Iron Man,4,teammates
+War Machine,Vision,Team Iron Man,Team Iron Man,3,teammates
+War Machine,Black Panther,Team Iron Man,Team Iron Man,3,allies
+War Machine,Spider-Man,Team Iron Man,Team Iron Man,2,teammates
+Black Widow,Vision,Team Iron Man,Team Iron Man,4,teammates
+Black Widow,Black Panther,Team Iron Man,Team Iron Man,3,allies
+Black Widow,Spider-Man,Team Iron Man,Team Iron Man,2,teammates
+Vision,Black Panther,Team Iron Man,Team Iron Man,2,allies
+Vision,Spider-Man,Team Iron Man,Team Iron Man,2,teammates
+Black Panther,Spider-Man,Team Iron Man,Team Iron Man,2,allies
